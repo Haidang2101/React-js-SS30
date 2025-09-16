@@ -1,0 +1,19 @@
+{
+  "todos": [
+    {
+      "id": "3",
+      "title": "Nấu cơm",
+      "completed": true
+    },
+    {
+      "id": "f5a7",
+      "title": "xem tivi",
+      "completed": true
+    },
+    {
+      "id": "fdb0",
+      "title": "chơi game",
+      "completed": true
+    }
+  ]
+}
